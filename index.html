@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Grade Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Grade Tracker</h1>
+        
+        <div class="input-section">
+            <input type="text" id="nameInput" placeholder="Student Name" class="input">
+            <input type="number" id="gradeInput" placeholder="Grade (0-100)" class="input">
+            <button id="addBtn">Add Student</button>
+        </div>
+
+        <div class="stats-section">
+            <h3>Average Grade: <span id="averageDisplay">0</span></h3>
+        </div>
+
+        <ul id="studentList"></ul>
+        <br>
+        <p>** students with a grade above average comes with a ghost white colored background</p>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
