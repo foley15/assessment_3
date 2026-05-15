@@ -70,7 +70,7 @@ function updateUI() {
         const li = document.createElement('li')
 
      //Displaying list of students .
-        li.innerHTML = `<span><strong>#${student.id}</strong></span> <span>${student.name}</span> <span>${student.grade}</span> <button class="deleteBtn" onclick="deleteStudent(${student.id})">Remove</button>`
+        li.innerHTML = `<span class="studentId"><strong>#${student.id}</strong></span> <span class="studentName">${student.name}</span> <span class="studentGrade">${student.grade}</span> <button class="deleteBtn" onclick="deleteStudent(${student.id})">Remove</button>`
         listElement.appendChild(li)
 
         //Highlight students who scored above average.

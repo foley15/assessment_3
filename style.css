@@ -29,6 +29,7 @@ body {
 
     .container {
         width: 100%;
+        min-width: 480px;
         padding: 15px;
         box-sizing: border-box;
     }
@@ -84,6 +85,7 @@ button:hover {
 }
 
 .deleteBtn {
+    flex: 0.5;
     background-color: #e74c3c;
     font-size: 0.8rem;
     border-radius: 8px;
@@ -98,7 +100,7 @@ ul {
     padding: 0;
 }
 
-li {
+/* li {
     display: grid;
     grid-template-columns: 50px 1fr 200px 100px;
     align-items: center;
@@ -106,7 +108,26 @@ li {
     padding: 10px;
     font-size: 1.2rem;
     border-bottom: 1px solid #e4e4e4;
+} */
+
+li {
+    display: flex;
+    gap: 10px;
+    font-size: 1.2rem;
+    padding: 10px;
+    border-bottom: 1px solid #e4e4e4;
 }
+
+.studentId {
+    flex: 1;
+}
+.studentName {
+    flex: 2;
+}
+.studentGrade {
+    flex: 1;
+}
+
 
 .stats-section {
     margin-top: 10px;
