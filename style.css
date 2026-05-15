@@ -15,44 +15,10 @@ body {
     background-color: #fff;
     padding: 2rem;
     width: 60%;
-    min-width: 650px; 
+    max-width: 750px; 
     margin: auto;
     border-radius: 8px;
     box-shadow: 0 4px 6px hsla(0, 0%, 0%, 0.132);  
-}
-
-/*Mobile view*/
-@media (max-width: 400px) {
-    body {
-        padding: 10px;
-    }
-
-    .container {
-        width: 100%;
-        min-width: 400px;
-        padding: 15px;
-        box-sizing: border-box;
-    }
-
-    .input-section {
-        flex-direction: column;
-    }
-
-    input, button {
-        width: 100%;
-        font-size: 16px;
-    }
-
-    li {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 10px;
-    }
-
-    .deleteBtn {
-        width: 100%;
-        text-align: center;
-    }
 }
 
 .input-section {
@@ -134,4 +100,38 @@ li {
     padding-top: 10px;
     color: #2c3e50;
     margin-bottom: 10px;
+}
+
+/*Mobile view*/
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    input, button {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .deleteBtn {
+        width: 100%;
+        text-align: center;
+    }
 }
