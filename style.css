@@ -22,14 +22,14 @@ body {
 }
 
 /*Mobile view*/
-@media (max-width: 480px) {
+@media (max-width: 400px) {
     body {
         padding: 10px;
     }
 
     .container {
         width: 100%;
-        min-width: 480px;
+        min-width: 400px;
         padding: 15px;
         box-sizing: border-box;
     }
